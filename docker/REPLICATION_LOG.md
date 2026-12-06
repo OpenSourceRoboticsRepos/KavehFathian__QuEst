@@ -4,13 +4,13 @@ year: 2018
 repo: KavehFathian__QuEst
 url: https://github.com/KavehFathian/QuEst
 commit: b456f79
-paper: QuEst: A Quaternion-Based Approach for Camera Motion Estimation From Minimal Feature Points
+paper: "QuEst: A Quaternion-Based Approach for Camera Motion Estimation From Minimal Feature Points"
 languages: C++ (plus the authors' MATLAB toolbox, run in GNU Octave)
 ros: ROS 1 Noetic (node built, not launched)
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/build_opencv.sh, docker/build.sh, docker/strip_debug.sh, docker/quest_harness.cpp, docker/compare_matlab.m, docker/octave_shim/+coder/extrinsic.m, docker/run_demo.sh
 base_image: ros:noetic-ros-base-focal
-gpu_required: no
+gpu_required: "no"
 data: synthetic (generated two-view correspondences); authors' MATLAB toolbox downloaded from Google Drive (93 kB)
 demo: synthetic 5-point benchmark of upstream QuEst.cpp solver (noise 0-10 px, 1000 trials/level, runtime, upstream residue selection and RANSAC) plus the authors' MATLAB QuEst in Octave on the same 1600 problems
 run_command: docker build --progress=plain -t osrr/kavehfathian__quest:demo . && docker run --rm --name osrr_quest osrr/kavehfathian__quest:demo
@@ -20,7 +20,7 @@ fixes: OpenCV 4.2.0 + contrib xfeatures2d (NONFREE) built from source because Ub
 image_size: 3.23 GB
 build_minutes: 32
 work_minutes: 80
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
