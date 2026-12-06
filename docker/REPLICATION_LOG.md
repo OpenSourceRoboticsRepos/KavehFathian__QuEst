@@ -129,7 +129,8 @@ Comparison with the paper:
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2018/repos/KavehFathian__QuEst
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/KavehFathian__QuEst.git
+cd KavehFathian__QuEst
 docker build --progress=plain -t osrr/kavehfathian__quest:demo .
 docker run --rm --name osrr_quest osrr/kavehfathian__quest:demo                                   # 1000 trials/level
 docker run --rm --name osrr_quest osrr/kavehfathian__quest:demo /opt/quest/docker/run_demo.sh 5000 # more trials
