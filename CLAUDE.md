@@ -39,3 +39,10 @@ docker run --rm --name osrr_quest osrr/kavehfathian__quest:demo /opt/quest/docke
 - `docker/run_demo.sh`: runs both, prints `[demo] RESULT: PASS|FAIL`.
 
 The ROS node itself is built but not launched: it needs live synchronized camera topics, a display for `imshow`, and SURF (nonfree, not enabled in Ubuntu's OpenCV build).
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/kavehfathian__quest:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/kavehfathian__quest:demo osrr/kavehfathian__quest:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
